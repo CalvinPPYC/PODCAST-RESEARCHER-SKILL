@@ -1,0 +1,4 @@
+interface:
+  display_name: "Podcast Researcher"
+  short_description: "把播客与视频转成逐字稿驱动、可核验、可追溯的战略研究报告"
+  default_prompt: "Use $podcast-researcher to turn this podcast or video into a transcript-grounded, fact-checked strategic research report."
